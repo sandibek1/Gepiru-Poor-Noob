@@ -1,0 +1,22 @@
+{
+  "id": "sandibek1.gepiru",
+  "name": "Gepiru",
+  "version": "v1.0.0",
+  "developer": "Blu3Balled",
+  "description": "Side button with Gepiru photo.",
+  "repository": "https://github.com/sandibek1/Gepiru",
+  "tags": ["interface", "joke"],
+  "platforms": [
+    "windows",
+    "android32",
+    "android64",
+    "macos",
+    "ios"
+  ],
+  "dependencies": {
+    "geode.node-ids": {
+      "version": "v1.25.1",
+      "importance": "required"
+    }
+  }
+}
